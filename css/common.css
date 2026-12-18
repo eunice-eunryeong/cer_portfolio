@@ -8,6 +8,7 @@
     url(../fonts/Pretendard-Regular.woff) format('woff'),
     url(../fonts/Pretendard-Regular.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Pretendard';
   font-style: normal;
@@ -18,6 +19,7 @@
     url(../fonts/Pretendard-Medium.woff) format('woff'),
     url(../fonts/Pretendard-Medium.ttf) format('truetype');
 }
+
 @font-face {
   font-family: 'Pretendard';
   font-style: normal;
@@ -39,14 +41,12 @@
 /* 컬러 변수 */
 /* :root는 html을 의미 */
 :root {
-  --point-color1: #94765e;
-  --point-color2: #53117b;
+  --point-color1: #536D68;
+  --point-color2: #D9C8B4;
   --point-color3: #ceaf85;
-  --point-color4: #efefef;
-  --point-color5: #e5e5e5;
-  --gray-400: #f2f2f2;
-  --gray-500: #bbb;
-  --gray-600: #000;
+  --gray-400: #F5F3ED;
+  --gray-500: #292F2D;
+  --gray-600: #222;
 }
 
 /* rem단위사용시 주석풀고 사용 */
@@ -163,6 +163,7 @@ address,
 em {
   font-style: normal;
 }
+
 strong {
   font-weight: normal;
 }
@@ -234,6 +235,7 @@ body {
 body.on {
   overflow: hidden;
 }
+
 /* iOS 사파리는 페이지최상단에서만 hidden이 걸리므로 페이지 위로 올라오게함(모바일,반응형) */
 /* body.on { overflow: hidden; position: fixed; left:0; top:0; width:100%; } */
 
@@ -256,6 +258,7 @@ table {
 #skip-navi {
   position: relative;
 }
+
 #skip-navi a {
   position: absolute;
   left: 0;
@@ -266,6 +269,7 @@ table {
   z-index: 99999;
   text-align: center;
 }
+
 #skip-navi a:hover,
 #skip-navi a:active,
 #skip-navi a:focus {
@@ -331,20 +335,28 @@ caption,
 ::-webkit-input-placeholder {
   color: #ccc;
   font-weight: 400;
-} /* Webkit,크롬,사파리 */
+}
+
+/* Webkit,크롬,사파리 */
 :-moz-placeholder {
   color: #ccc;
   font-weight: 400;
-} /* Firefox 4-18 */
+}
+
+/* Firefox 4-18 */
 ::-moz-placeholder {
   color: #ccc;
   opacity: 1;
   font-weight: 400;
-} /* Firefox 19+ */
+}
+
+/* Firefox 19+ */
 :-ms-input-placeholder {
   color: #ccc !important;
   font-weight: 400;
-} /* IE10+ */
+}
+
+/* IE10+ */
 
 /* IE x버튼, password 눈모양 제거 */
 input::-ms-clear,
@@ -429,6 +441,7 @@ input[type='checkbox']:checked + label::before {
   font-size: 15px;
   font-weight: 500;
 }
+
 /* 체크했을 때 */
 .checkbox:has(input[type='checkbox']:checked) {
   background: #63388c;
@@ -467,6 +480,7 @@ input[type='radio']:checked + label::before {
   cursor: pointer;
   vertical-align: top;
 }
+
 .radio::before,
 .radio2::before {
   content: '';
@@ -475,6 +489,7 @@ input[type='radio']:checked + label::before {
   border-radius: 50%;
   border: 2px solid #000;
 }
+
 /* :has - ios 15.4부터 지원 */
 /* .radio:has(input[type='radio']:checked)::before {
   background: url(../images/common/circle.svg) no-repeat 50% 50% / 14px;
@@ -495,6 +510,7 @@ select::-ms-expand {
   z-index: 0;
   background: #fff;
 }
+
 .select-wrap:after {
   content: '';
   position: absolute;
@@ -507,6 +523,7 @@ select::-ms-expand {
   border-right-width: 5px;
   border-top-color: #333;
 }
+
 .select-wrap select {
   width: 100%;
   border: none;
@@ -566,6 +583,7 @@ select::-ms-expand {
 .select-custom .select-list a:hover {
   background: #eee;
 }
+
 /* 파일선택 */
 .file-wrap {
   max-width: 500px;
@@ -573,10 +591,12 @@ select::-ms-expand {
   border: 1px solid #999;
   display: flex;
 }
+
 div.file-wrap input[type='text'] {
   border: none;
   width: calc(100% - 98px);
 }
+
 div.file-wrap label {
   width: 98px;
   line-height: 50px;
@@ -585,6 +605,7 @@ div.file-wrap label {
   cursor: pointer;
   font-weight: 500;
 }
+
 div.file-wrap label::before {
   content: '';
   position: absolute;
@@ -623,6 +644,7 @@ div.file-wrap label::before {
   border: none;
   font-size: 14px;
 }
+
 /* .point-btn1::after {
   content: '';
   width:17px;
@@ -639,6 +661,7 @@ div.file-wrap label::before {
   color: #fff;
   border: 1px solid #fff;
 }
+
 .point-btn2::after {
   content: '';
   width: 20px;
@@ -660,6 +683,7 @@ div.file-wrap label::before {
   gap: 0 10px;
   font-size: 17px;
 }
+
 .point-btn3::before {
   content: '';
   width: 18px;
@@ -702,17 +726,21 @@ div.file-wrap label::before {
   border: 1px solid #999;
   padding: 0 10px;
 }
+
 [class*='label-btn']::before {
   content: '';
   width: 24px;
   height: 24px;
 }
+
 .delete-label-btn::before {
   background: url(../images/common/delete.svg) no-repeat 0 0 / 100%;
 }
+
 .send-label-btn {
   flex-direction: row-reverse;
 }
+
 .send-label-btn::before {
   background: url(../images/common/send.svg) no-repeat 0 0 / 100%;
 }
@@ -727,14 +755,17 @@ div.file-wrap label::before {
   background: none;
   margin-right: 0;
 }
+
 [class*='icon-btn']:before {
   content: '';
   width: 24px;
   height: 24px;
 }
+
 .delete-icon-btn:before {
   background: url(../images/common/delete.svg) no-repeat 50% 50% / 100%;
 }
+
 .send-icon-btn:before {
   background: url(../images/common/send.svg) no-repeat 50% 50% / 100%;
 }
@@ -746,9 +777,11 @@ div.file-wrap label::before {
   /* 줄간격으로 인해 기본높이가 커지므로 줄여줌 */
   line-height: 1;
 }
+
 .download-btn:hover {
   border-bottom: 1px solid #000;
 }
+
 .download-btn:hover [class^='icon-download'] {
   transform: translateY(-1px);
 }
@@ -761,21 +794,27 @@ div.file-wrap label::before {
   background: url(../images/common/sprite_pc_new.png) no-repeat;
   vertical-align: top;
 }
+
 .pdf-file-icon {
   background-position-x: -125px;
 }
+
 .mp4-file-icon {
   background-position-x: 0px;
 }
+
 .txt-file-icon {
   background-position-x: -25px;
 }
+
 .ppt-file-icon {
   background-position-x: -50px;
 }
+
 .doc-file-icon {
   background-position-x: -75px;
 }
+
 .xls-file-icon {
   background-position-x: -100px;
 }
@@ -788,15 +827,19 @@ div.file-wrap label::before {
   height: 24px;
   background: url(../images/common/set_os.svg) no-repeat;
 }
+
 [class*='device-icon']:hover {
   background-position-x: -50px;
 }
+
 .pc-device-icon {
   background-position: 0 0;
 }
+
 .mobile-device-icon {
   background-position: 0 -50px;
 }
+
 .console-device-icon {
   background-position: 0 -100px;
 }
@@ -811,24 +854,31 @@ div.file-wrap label::before {
   height: 20px;
   background: url(../images/common/set_community.svg) no-repeat;
 }
+
 [class*='sns-icon']:hover {
   background-position-x: -50px;
 }
+
 .forum-sns-icon {
   background-position: 0 0;
 }
+
 .youtube-sns-icon {
   background-position: 0 -50px;
 }
+
 .facebook-sns-icon {
   background-position: 0 -100px;
 }
+
 .twitter-sns-icon {
   background-position: 0 -150px;
 }
+
 .cafe-sns-icon {
   background-position: 0 -200px;
 }
+
 .community-sns-icon {
   background-position: 0 -250px;
 }
@@ -845,6 +895,7 @@ caption.nohead {
   padding: 56px 40px;
   margin-bottom: 80px;
 }
+
 .board-search {
   display: flex;
   justify-content: center;
@@ -857,6 +908,7 @@ caption.nohead {
   display: flex;
   border: 1px solid #ddd;
 }
+
 .board-search input[type='search'] {
   /* 폼요소는 기본크기가 있으므로 flex-grow:1해도 기본크기 이하로 줄어들지않으므로 width를 정확히 잡아주면 줄어듬 */
   width: calc(100% - 60px);
@@ -864,6 +916,7 @@ caption.nohead {
   border: none;
   font-size: 18px;
 }
+
 .board-search .search-btn {
   width: 60px;
   height: 46px;
@@ -877,6 +930,7 @@ caption.nohead {
   justify-content: flex-end;
   margin-bottom: 10px;
 }
+
 .board-list .write-btn {
   padding: 10px 20px;
   border: 1px solid #333;
@@ -887,30 +941,37 @@ caption.nohead {
 .board-list table {
   border-top: 2px solid #000;
 }
+
 .board-list th {
   height: 100px;
   color: #333;
   border-bottom: 1px solid #707070;
   font-size: 20px;
 }
+
 .board-list .col1 {
   width: 120px;
 }
+
 .board-list .col3 {
   width: 200px;
 }
+
 .board-list .col4 {
   width: 200px;
 }
+
 .board-list td {
   height: 100px;
   text-align: center;
   font-size: 18px;
   border-bottom: 1px solid #707070;
 }
+
 .board-list .td-left {
   text-align: left;
 }
+
 .board-list td a {
   display: -webkit-box;
   /* line-clamp 표준 속성 없음 */
@@ -918,6 +979,7 @@ caption.nohead {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 .board-list .file {
   display: inline-block;
   padding-bottom: 3px;
@@ -936,6 +998,7 @@ caption.nohead {
   justify-content: center;
   margin-top: 40px;
 }
+
 .board-pagination [class*='paging'] {
   height: 32px;
   width: 32px;
@@ -943,26 +1006,32 @@ caption.nohead {
   justify-content: center;
   align-items: center;
 }
+
 .board-pagination [class*='paging']::after {
   content: '';
   width: 14px;
   height: 12px;
   background: url(../images/common/page_two.svg) no-repeat;
 }
+
 .board-pagination .prev-paging {
   margin-right: 20px;
 }
+
 .board-pagination .prev-paging::after {
   width: 7px;
   background-image: url(../images/common/page_one.svg);
 }
+
 .board-pagination .next-paging {
   transform: rotate(180deg);
 }
+
 .board-pagination .next-paging::after {
   background-image: url(../images/common/page_one.svg);
   width: 7px;
 }
+
 .board-pagination .last-paging {
   transform: rotate(180deg);
 }
@@ -976,10 +1045,12 @@ caption.nohead {
   border-radius: 50%;
   color: #999;
 }
+
 .board-pagination .num.active {
   background: var(--point-color1);
   color: #fff;
 }
+
 .board-pagination .next-paging {
   margin-left: 20px;
 }
@@ -990,11 +1061,13 @@ caption.nohead {
   justify-content: flex-end;
   margin-bottom: 10px;
 }
+
 .board-view .modify-btn {
   padding: 10px 20px;
   border: 1px solid #333;
   font-weight: 500;
 }
+
 .board-view .view-tit {
   border-top: 2px solid #000;
   padding: 40px;
@@ -1004,26 +1077,32 @@ caption.nohead {
   align-items: center;
   border-bottom: 1px solid #ddd;
 }
+
 .board-view .view-tit h3 {
   font-size: 32px;
   font-weight: 500;
   color: var(--gray-600);
   line-height: 1.2;
 }
+
 .board-view .view-tit .date {
   /* flex아이템 가로길이가 줄어들지 않도록 */
   flex-shrink: 0;
   color: #999;
 }
+
 .board-view .view-con {
   padding: 80px 40px;
 }
+
 .board-view .view-paging {
   display: flex;
 }
+
 .board-view .view-paging {
   border-top: 1px solid #ddd;
 }
+
 .board-view .view-paging dt {
   background: #f8f8f8;
   width: 200px;
@@ -1033,13 +1112,16 @@ caption.nohead {
   color: #999;
   flex-shrink: 0;
 }
-.board-view .view-paging + .view-paging {
+
+.board-view .view-paging+.view-paging {
   border-bottom: 1px solid #ddd;
 }
+
 .board-view .view-paging dd {
   padding: 20px 0 20px 50px;
   flex-grow: 1;
 }
+
 .board-view .view-paging a {
   color: var(--gray-400);
   display: -webkit-box;
@@ -1047,6 +1129,7 @@ caption.nohead {
   -webkit-line-clamp: 1;
   overflow: hidden;
 }
+
 .board-view .btn-wrap {
   display: flex;
   justify-content: center;
@@ -1059,10 +1142,12 @@ caption.nohead {
   font-weight: 700;
   margin-bottom: 30px;
 }
+
 .board-write .note {
   text-align: right;
   color: #f44336;
 }
+
 .board-write .star {
   width: 7px;
   height: 6px;
@@ -1071,6 +1156,7 @@ caption.nohead {
   margin: 0 5px;
   vertical-align: 2px;
 }
+
 .board-write th {
   width: 196px;
   font-weight: 400;
@@ -1078,12 +1164,15 @@ caption.nohead {
   text-align: left;
   padding: 10px 0;
 }
+
 .board-write .th-top {
   vertical-align: top;
 }
+
 .board-write td {
   padding: 10px 0;
 }
+
 .board-write input[type='text'] {
   width: 100%;
   height: 50px;
@@ -1091,6 +1180,7 @@ caption.nohead {
   border: none;
   border-bottom: 1px solid #ddd;
 }
+
 .board-write textarea {
   width: 100%;
   font-size: 18px;
@@ -1098,15 +1188,18 @@ caption.nohead {
   background: #f8f8f8;
   border: none;
 }
+
 .board-write .td-flex {
   display: flex;
   align-items: center;
   gap: 0 30px;
 }
+
 .board-write .file-note {
   font-size: 15px;
   color: var(--gray-400);
 }
+
 .board-write .btn-wrap {
   display: flex;
   justify-content: center;
@@ -1119,6 +1212,7 @@ caption.nohead {
   border-top: 2px solid #333;
   text-align: center;
 }
+
 .fee-tbl th {
   padding: 20px 5px;
   font-size: 18px;
@@ -1127,18 +1221,22 @@ caption.nohead {
   border-bottom: none;
   background: #f7f7f7;
 }
+
 .fee-tbl .room {
   padding: 15px 30px;
   color: #000;
   background: #f7f7f7;
 }
+
 .fee-tbl .col1 {
   width: 30%;
 }
+
 .fee-tbl td {
   border: 1px solid #d9d9d9;
   padding: 15px 30px;
 }
+
 .fee-tbl .td-right {
   text-align: right;
 }
@@ -1149,16 +1247,19 @@ caption.nohead {
   opacity: 0;
   transition: all 1s;
 }
+
 .animate-fade-up {
   transform: translate(0, 100px);
   opacity: 0;
   transition: all 1s;
 }
+
 .animate-fade-flip {
   transform: rotateY(90deg);
   transition: all 1s;
   opacity: 0;
 }
+
 [class*='animate-fade'].on {
   opacity: 1;
   transform: translate(0, 0) rotate(0);
@@ -1171,9 +1272,11 @@ caption.nohead {
   top: 2px;
   cursor: pointer;
 }
+
 .ui-datepicker .ui-datepicker-prev:hover {
   border: none;
 }
+
 .ui-datepicker .ui-datepicker-next {
   background: url(../images/arrow-left.svg) no-repeat center center;
   transform: rotate(180deg);
@@ -1181,6 +1284,7 @@ caption.nohead {
   top: 2px;
   cursor: pointer;
 }
+
 .ui-datepicker .ui-datepicker-next:hover {
   border: none;
 }
@@ -1189,9 +1293,11 @@ caption.nohead {
   .board-search-wrap {
     padding: 40px;
   }
+
   .board-search .select-wrap {
     width: 30%;
   }
+
   .board-search .input-wrap {
     width: 70%;
   }
@@ -1199,19 +1305,24 @@ caption.nohead {
   .board-list .write-btn {
     font-size: 16px;
   }
+
   .board-list th {
     height: 70px;
     font-size: 17px;
   }
+
   .board-list .col1 {
     width: 80px;
   }
+
   .board-list .col3 {
     width: 130px;
   }
+
   .board-list .col4 {
     width: 120px;
   }
+
   .board-list td {
     font-size: 16px;
     height: 70px;
@@ -1220,25 +1331,32 @@ caption.nohead {
   .board-view .view-tit {
     padding: 20px;
   }
+
   .board-view .view-tit h3 {
     font-size: 26px;
   }
+
   .board-view .view-tit .date {
     font-size: 14px;
   }
+
   .board-view .view-con {
     padding: 40px 20px;
   }
+
   .board-view .view-paging dt {
     width: 160px;
     padding: 15px 0;
   }
+
   .board-view .view-paging dd {
     padding: 15px 30px;
   }
+
   .board-view .btn-wrap {
     margin-top: 30px;
   }
+
   .board-view .btn-wrap .point-btn3 {
     height: 50px;
     width: 180px;
@@ -1247,11 +1365,13 @@ caption.nohead {
   .board-write th {
     width: 14%;
   }
+
   .board-write .td-flex {
     flex-direction: column;
     align-items: flex-start;
     gap: 10px 0;
   }
+
   .board-write .td-flex .file-wrap {
     max-width: 100%;
   }
@@ -1262,15 +1382,18 @@ caption.nohead {
     padding: 15px;
     margin-bottom: 30px;
   }
+
   .board-search .select-wrap select {
     height: 38px;
     font-size: 13px;
   }
+
   .board-search input[type='search'] {
     height: 38px;
     font-size: 13px;
     width: calc(100% - 40px);
   }
+
   .board-search .search-btn {
     width: 40px;
     height: 38px;
@@ -1279,21 +1402,26 @@ caption.nohead {
   .board-list .write-btn {
     font-size: 13px;
   }
+
   .board-list th:first-child,
   .board-list td:first-child {
     display: none;
   }
+
   .board-list th {
     height: 50px;
     font-size: 14px;
   }
+
   .board-list td {
     height: 50px;
     font-size: 13px;
   }
+
   .board-list .col3 {
     width: 80px;
   }
+
   .board-list .col4 {
     width: 80px;
   }
@@ -1302,15 +1430,18 @@ caption.nohead {
     width: 28px;
     height: 28px;
   }
+
   .board-pagination .prev-paging {
     margin-right: 5px;
   }
+
   .board-pagination .num {
     width: 28px;
     height: 28px;
     line-height: 28px;
     font-size: 13px;
   }
+
   .board-pagination .next-paging {
     margin-left: 5px;
   }
@@ -1318,32 +1449,39 @@ caption.nohead {
   .board-view .modify-btn {
     font-size: 13px;
   }
+
   .board-view .view-tit {
     flex-direction: column;
     align-items: flex-start;
     padding: 10px;
     gap: 10px 0;
   }
+
   .board-view .view-tit h3 {
     font-size: 18px;
   }
+
   .board-view .view-tit .date {
     font-size: 12px;
   }
+
   .board-view .view-paging dt {
     width: 80px;
     font-size: 13px;
     padding: 10px 0;
   }
+
   .board-view .view-paging dd {
     font-size: 13px;
     padding: 10px;
   }
+
   .board-view .btn-wrap .point-btn3 {
     height: 40px;
     width: 160px;
     font-size: 14px;
   }
+
   .board-view .btn-wrap .point-btn3::before {
     width: 14px;
     height: 13px;
@@ -1352,39 +1490,49 @@ caption.nohead {
   .board-write .note {
     font-size: 14px;
   }
+
   .board-write th {
     font-size: 15px;
     width: 60px;
   }
+
   .board-write input[type='text'] {
     font-size: 15px;
     height: 40px;
   }
+
   .board-write textarea {
     font-size: 15px;
   }
+
   .board-write .th-top {
     padding-top: 24px;
   }
+
   .board-write tr:last-child th {
     vertical-align: top;
     padding-top: 28px;
   }
+
   .board-write .file-wrap input[type='text'] {
     width: calc(100% - 80px);
   }
+
   .board-write .file-wrap label {
     height: 40px;
     line-height: 40px;
     font-size: 15px;
     width: 80px;
   }
+
   .board-write .file-note {
     font-size: 13px;
   }
+
   .board-write .btn-wrap {
     margin-top: 40px;
   }
+
   .board-write .btn-wrap a {
     width: 50%;
     max-width: 160px;
