@@ -4,20 +4,20 @@ html {
 }
 
 body {
-    background-color: #F5F3ED;
-    color: #292F2D;
+    background-color: var(--gray-400);
+    color: var(--gray-500);
     font-size: 16px;
     line-height: 1.6;
 }
 
 a {
-    color: #292F2D;
+    color: var(--gray-500);
 }
 
 .page-wrap {
     width: 100%;
     min-height: 100vh;
-    background-color: #F5F3ED;
+    background-color: var(--gray-400);
 }
 
 .container-box {
@@ -34,7 +34,7 @@ a {
     width: 100%;
     height: 100px;
     background-color: rgba(245, 243, 237, 0.92);
-    border-bottom: 1px solid #D9C8B4;
+    border-bottom: 1px solid var(--point-color2);
     backdrop-filter: blur(8px);
 }
 
@@ -53,7 +53,7 @@ a {
     font-size: 20px;
     font-weight: 700;
     letter-spacing: -2px;
-    color: #292F2D;
+    color: var(--gray-600);
 }
 
 .nav-list {
@@ -67,12 +67,12 @@ a {
     padding: 6px 0;
     font-size: 15px;
     font-weight: 500;
-    color: #292F2D;
+    color: var(--gray-600);
     transition: color 0.2s ease;
 }
 
 .nav-link:hover {
-    color: #C18C70;
+    color: var(--point-color3);
 }
 
 /* ================= 메인 영역 */
@@ -82,8 +82,8 @@ a {
 
 .hero-block {
     padding: 112px 0 96px;
-    background-color: #536D68;
-    border-bottom: 1px solid #536D68;
+    background-color: var(--point-color1);
+    border-bottom: 1px solid var(--point-color2);
 }
 
 .hero-kicker {
@@ -91,7 +91,7 @@ a {
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1px;
-    color: #D9C8B4;
+    color: var(--point-color2);
 }
 
 .hero-title {
@@ -100,7 +100,7 @@ a {
     font-weight: 700;
     line-height: 1.22;
     letter-spacing: -1px;
-    color: #F5F3ED;
+    color: var(--gray-400);
 }
 
 .hero-desc {
@@ -108,7 +108,7 @@ a {
     margin-top: 28px;
     font-size: 17px;
     line-height: 1.7;
-    color: #D9C8B4;
+    color: var(--point-color2);
 }
 
 /* ================= 공통 블록 헤더 */
@@ -122,7 +122,7 @@ a {
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 1px;
-    color: #536D68;
+    color: var(--point-color3);
 }
 
 .block-title {
@@ -130,17 +130,17 @@ a {
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: -1px;
-    color: #292F2D;
+    color: var(--gray-600);
 }
 
 /* ================= WORK 영역 */
 .work-block {
     padding: 96px 0;
-    border-bottom: 1px solid #D9C8B4;
+    border-bottom: 1px solid var(--point-color2);
 }
 
 .work-list {
-    border-top: 1px solid #292F2D;
+    border-top: 1px solid var(--point-color1);
 }
 
 .work-row {
@@ -149,7 +149,7 @@ a {
     justify-content: space-between;
     gap: 32px;
     padding: 36px 0;
-    border-bottom: 1px solid #D9C8B4;
+    border-bottom: 1px solid var(--point-color2);
 }
 
 .work-meta {
@@ -163,13 +163,13 @@ a {
 .work-num {
     font-size: 14px;
     font-weight: 700;
-    color: #536D68;
+    color: var(--point-color3);
 }
 
 .work-tag {
     font-size: 13px;
     font-weight: 700;
-    color: #292F2D;
+    color: var(--point-color1);
 }
 
 .work-body {
@@ -182,13 +182,13 @@ a {
     font-size: 22px;
     font-weight: 700;
     line-height: 1.35;
-    color: #292F2D;
+    color: var(--gray-600);
 }
 
 .work-summary {
     font-size: 15px;
     line-height: 1.7;
-    color: #292F2D;
+    color: var(--gray-500);
 }
 
 .work-note {
@@ -200,14 +200,14 @@ a {
 .work-detail {
     font-size: 14px;
     font-weight: 500;
-    color: #536D68;
+    color: var(--point-color1);
 }
 
 /* ================= ABOUT 영역 */
 .about-block {
     padding: 96px 0;
-    border-bottom: 1px solid #D9C8B4;
-    background-color: #F5F3ED;
+    border-bottom: 1px solid var(--point-color2);
+    background-color: var(--gray-400);
 }
 
 .about-grid {
@@ -226,13 +226,13 @@ a {
     font-size: 24px;
     font-weight: 700;
     line-height: 1.45;
-    color: #292F2D;
+    color: var(--gray-600);
 }
 
 .about-copy {
     font-size: 16px;
     line-height: 1.75;
-    color: #292F2D;
+    color: var(--gray-500);
 }
 
 .about-pillar-col {
@@ -244,21 +244,22 @@ a {
 
 .pillar-card {
     padding: 28px 32px;
-    background-color: #D9C8B4;
-    border: 1px solid #D9C8B4;
+    border-radius: 20px;
+    background-color: var(--point-color2);
+    border: 1px solid var(--point-color2);
 }
 
 .pillar-title {
     margin-bottom: 8px;
     font-size: 18px;
     font-weight: 700;
-    color: #292F2D;
+    color: var(--gray-600);
 }
 
 .pillar-text {
     font-size: 15px;
     line-height: 1.65;
-    color: #292F2D;
+    color: var(--gray-500);
 }
 
 /* ================= CONTACT 영역 */
@@ -268,8 +269,9 @@ a {
 
 .contact-panel {
     padding: 28px 32px;
-    background-color: #536D68;
-    color: #F5F3ED;
+    background-color: var(--point-color1);
+    border-radius: 20px;
+    color: var(--gray-400);
 }
 
 .contact-message {
@@ -277,7 +279,7 @@ a {
     font-size: 16px;
     font-weight: 500;
     line-height: 1.5;
-    color: #D9C8B4;
+    color: var(--gray-400);
 }
 
 .contact-email-text {
@@ -285,7 +287,7 @@ a {
     font-size: 20px;
     font-weight: 700;
     line-height: 1.4;
-    color: #F5F3ED;
+    color: var(--gray-400);
 }
 
 .contact-actions {
@@ -298,7 +300,8 @@ a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 12px 20px;
+    width: 100%;
+    height: 48px;
     font-size: 14px;
     font-weight: 600;
     line-height: 1.2;
@@ -306,34 +309,35 @@ a {
 }
 
 .contact-btn-primary {
-    background-color: #D9C8B4;
-    border: 1px solid #D9C8B4;
-    color: #292F2D;
+    background-color: var(--gray-400);
+    border: 1px solid var(--gray-400);
+    color: var(--gray-500);
+    border-radius: 20px;
 }
 
 .contact-btn-primary:hover {
-    background-color: #C18C70;
-    border-color: #C18C70;
-    color: #292F2D;
+    background-color: var(--point-color3);
+    border-color: var(--point-color3);
+    color: var(--gray-400);
 }
 
 .contact-btn-secondary {
     background-color: transparent;
-    border: 1px solid #F5F3ED;
-    color: #F5F3ED;
+    border: 1px solid var(--point-color2);
+    color: var(--gray-400);
+    border-radius: 20px;
 }
 
 .contact-btn-secondary:hover {
-    background-color: #C18C70;
-    border-color: #C18C70;
-    color: #292F2D;
+    background-color: var(--point-color3);
+    border-color: var(--point-color3);
 }
 
 /* ================= 하단 푸터 */
 .bottom-bar {
     padding: 32px 0;
-    border-top: 1px solid #D9C8B4;
-    background-color: #F5F3ED;
+    border-top: 1px solid var(--point-color2);
+    background-color: var(--gray-400);
 }
 
 .bottom-inner {
@@ -346,12 +350,12 @@ a {
 .footer-name {
     font-size: 15px;
     font-weight: 700;
-    color: #292F2D;
+    color: var(--gray-600);
 }
 
 .footer-copy {
     font-size: 14px;
-    color: #536D68;
+    color: var(--point-color1);
 }
 
 /* ================= 태블릿 분기점 (1200px 이하) */
