@@ -976,6 +976,7 @@ caption.nohead {
   display: -webkit-box;
   /* line-clamp 표준 속성 없음 */
   -webkit-line-clamp: 1;
+  line-clamp: 1;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -1127,6 +1128,7 @@ caption.nohead {
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 1;
+  line-clamp: 1;
   overflow: hidden;
 }
 

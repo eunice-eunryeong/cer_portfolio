@@ -15,13 +15,12 @@
     <link rel="apple-touch-icon-precomposed" href="images/favicon.png" />
     <link rel="stylesheet" href="css/jquery-ui.min.css" />
     <link rel="stylesheet" href="css/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="css/common.css?v=<?php echo time(); ?>" />
-    <link rel="stylesheet" href="css/main.css?v=<?php echo time(); ?>" />
+    <link rel="stylesheet" href="css/common.css?v=1.0.0" />
+    <link rel="stylesheet" href="css/main.css?v=1.0.0" />
     <script src="js/jquery-3.7.1.min.js"></script>
     <script src="js/jquery-ui.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
-    <script src="js/ui-common.js?v=<?php echo time(); ?>"></script>
-</head>
+    <script src="js/ui-common.js?v=1.0.0"></script>
 </head>
 
 <body>
@@ -43,7 +42,7 @@
         <main id="top" class="main-wrap">
             <div class="hero-block">
                 <div class="container-box">
-                    <p class="hero-kicker">EUNRYEONG C / OPS · MARKETING · CONTENT</p>
+                    <p class="hero-kicker">EUNRYEONG CHOO / OPS · MARKETING · CONTENT</p>
                     <h1 class="hero-title">
                         정돈된 기록과 날카로운 시선으로<br />
                         일상의 업무와 이야기를 결과물로 만듭니다.
@@ -56,10 +55,157 @@
             </div>
             <div id="work" class="work-block">
                 <div class="container-box">
-                    <div class="block-head">
+                    <div class="block-head work-block-head">
                         <span class="block-label">01 / WORK</span>
                         <h2 class="block-title">Selected Work</h2>
+                        <div class="work-swiper-navigation">
+                            <button type="button" class="swiper-button-prev work-swiper-prev"
+                                aria-label="이전 프로젝트"></button>
+                            <button type="button" class="swiper-button-next work-swiper-next"
+                                aria-label="다음 프로젝트"></button>
+                        </div>
                     </div>
+                    <div class="work-showcase" aria-label="프로젝트 포트폴리오 슬라이드">
+                        <div class="work-tabs" role="tablist" aria-label="프로젝트 카테고리">
+                            <button type="button" class="work-tab-btn is-active" role="tab" aria-selected="true"
+                                data-category="all">전체</button>
+                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
+                                data-category="ai-video">AI영상</button>
+                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
+                                data-category="youtube">유튜브</button>
+                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
+                                data-category="ppt-card">PPT 및 카드뉴스</button>
+                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
+                                data-category="site-renewal">사이트 리뉴얼</button>
+                        </div>
+
+                        <div class="work-swiper-wrap">
+                            <div class="swiper work-swiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide" data-category="ai-video">
+                                        <article class="work-card">
+                                            <div class="work-card__bg thumb-ai-1">
+                                                <div class="work-card__dim"></div>
+                                                <div class="work-card__content">
+                                                    <span class="work-card__badge">AI영상</span>
+                                                    <h3 class="work-card__title">리지 보든 예고편</h3>
+                                                    <p class="work-card__desc">AI 영상 프로젝트</p>
+                                                    <div class="work-card__actions">
+                                                        <a href="https://youtu.be/Q2mTAK9fs8w?si=07Hm7d-tdb6KR8_U"
+                                                            target="_blank" rel="noopener"
+                                                            class="work-card__btn work-card__btn--primary">영상 보기</a>
+                                                        <a href="pdf/lizzie.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 1</a>
+                                                        <a href="pdf/high1.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 2</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                    <div class="swiper-slide" data-category="ai-video">
+                                        <article class="work-card">
+                                            <div class="work-card__bg thumb-ai-2">
+                                                <div class="work-card__dim"></div>
+                                                <div class="work-card__content">
+                                                    <span class="work-card__badge">AI영상</span>
+                                                    <h3 class="work-card__title">AI 영상 프로젝트 2</h3>
+                                                    <p class="work-card__desc">영상 기획 및 제작 결과물</p>
+                                                    <div class="work-card__actions">
+                                                        <a href="#" class="work-card__btn work-card__btn--primary">영상
+                                                            보기</a>
+                                                        <a href="pdf/lizzie.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 1</a>
+                                                        <a href="pdf/high1.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 2</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                    <div class="swiper-slide" data-category="youtube">
+                                        <article class="work-card">
+                                            <div class="work-card__bg thumb-yt-1">
+                                                <div class="work-card__dim"></div>
+                                                <div class="work-card__content">
+                                                    <span class="work-card__badge">유튜브</span>
+                                                    <h3 class="work-card__title">YouTube 프로젝트 1</h3>
+                                                    <p class="work-card__desc">유튜브 콘텐츠 제작</p>
+                                                    <div class="work-card__actions">
+                                                        <a href="#" target="_blank" rel="noopener"
+                                                            class="work-card__btn work-card__btn--primary">영상 보기</a>
+                                                        <a href="pdf/lizzie.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 1</a>
+                                                        <a href="pdf/high1.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 2</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                    <div class="swiper-slide" data-category="youtube">
+                                        <article class="work-card">
+                                            <div class="work-card__bg thumb-yt-2">
+                                                <div class="work-card__dim"></div>
+                                                <div class="work-card__content">
+                                                    <span class="work-card__badge">유튜브</span>
+                                                    <h3 class="work-card__title">YouTube 프로젝트 2</h3>
+                                                    <p class="work-card__desc">유튜브 콘텐츠 제작</p>
+                                                    <div class="work-card__actions">
+                                                        <a href="#" target="_blank" rel="noopener"
+                                                            class="work-card__btn work-card__btn--primary">영상 보기</a>
+                                                        <a href="pdf/lizzie.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 1</a>
+                                                        <a href="pdf/high1.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF 2</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                    <div class="swiper-slide" data-category="ppt-card">
+                                        <article class="work-card">
+                                            <div class="work-card__bg thumb-ppt-1">
+                                                <div class="work-card__dim"></div>
+                                                <div class="work-card__content">
+                                                    <span class="work-card__badge">PPT 및 카드뉴스</span>
+                                                    <h3 class="work-card__title">PPT / 카드뉴스 프로젝트</h3>
+                                                    <p class="work-card__desc">발표자료 및 카드뉴스 제작</p>
+                                                    <div class="work-card__actions">
+                                                        <a href="pdf/lizzie.pdf" download
+                                                            class="work-card__btn work-card__btn--primary">PDF 다운로드</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                    <div class="swiper-slide" data-category="site-renewal">
+                                        <article class="work-card">
+                                            <div class="work-card__bg thumb-site-1">
+                                                <div class="work-card__dim"></div>
+                                                <div class="work-card__content">
+                                                    <span class="work-card__badge">사이트 리뉴얼</span>
+                                                    <h3 class="work-card__title">사이트 리뉴얼 프로젝트</h3>
+                                                    <p class="work-card__desc">Original 및 Renewal 비교</p>
+                                                    <div class="work-card__actions">
+                                                        <a href="#" target="_blank" rel="noopener"
+                                                            class="work-card__btn work-card__btn--primary">Original</a>
+                                                        <a href="#" target="_blank" rel="noopener"
+                                                            class="work-card__btn work-card__btn--ghost">Renewal</a>
+                                                        <a href="pdf/high1.pdf" target="_blank"
+                                                            class="work-card__btn work-card__btn--ghost">기획안 PDF</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination work-swiper-pagination"></div>
+                            </div>
+
+                        </div>
+                    </div>
+
                     <div class="work-list">
                         <div class="work-row">
                             <div class="work-meta">
@@ -165,7 +311,7 @@
                         </p>
                         <p class="contact-email-text">eunice711@naver.com</p>
                         <div class="contact-actions">
-                            <a href="resume.html" download="Eunryeong_C_Resume.pdf"
+                            <a href="pdf/eunryeongchoo_resume.pdf" download="추은령 이력서"
                                 class="contact-btn contact-btn-primary">
                                 이력서 다운로드 (PDF)
                             </a>

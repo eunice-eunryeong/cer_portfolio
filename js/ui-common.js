@@ -701,4 +701,57 @@ $(function () {
   $(document).on('click', function () {
     $('.discount .select-custom').removeClass('is-active');
   });
+
+  // 포트폴리오 작업물 카테고리 필터
+  if ($('.work-swiper').length) {
+    const workWrapper = $('.work-swiper .swiper-wrapper');
+    const originalWorkSlides = workWrapper.children('.swiper-slide').toArray();
+    let workSwiper = null;
+
+    function initWorkSwiper(category) {
+      if (workSwiper) {
+        workSwiper.destroy(true, true);
+        workSwiper = null;
+      }
+
+      workWrapper.empty();
+
+      originalWorkSlides.forEach(function (slide) {
+        if (category === 'all' || slide.dataset.category === category) {
+          workWrapper.append(slide);
+        }
+      });
+
+      workSwiper = new Swiper('.work-swiper', {
+        slidesPerView: 1,
+        spaceBetween: 16,
+        navigation: {
+          nextEl: '.work-swiper-next',
+          prevEl: '.work-swiper-prev',
+        },
+        pagination: {
+          el: '.work-swiper-pagination',
+          clickable: true,
+        },
+        breakpoints: {
+          768: { slidesPerView: 2, spaceBetween: 20 },
+          1200: { slidesPerView: 3, spaceBetween: 24 },
+        },
+        observer: true,
+        observeParents: true,
+      });
+    }
+
+    $('.work-tab-btn').on('click', function () {
+      const selectedCategory = $(this).attr('data-category');
+
+      $('.work-tab-btn')
+        .removeClass('is-active')
+        .attr('aria-selected', 'false');
+      $(this).addClass('is-active').attr('aria-selected', 'true');
+      initWorkSwiper(selectedCategory);
+    });
+
+    initWorkSwiper('all');
+  }
 });
