@@ -1,0 +1,485 @@
+/* ================= 기본 페이지 설정 */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fafafa;
+    color: #141414;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    color: #141414;
+}
+
+.page-wrap {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fafafa;
+}
+
+.container-box {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* ================= 상단 네비게이션 */
+.top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    height: 100px;
+    background-color: rgba(250, 250, 250, 0.92);
+    border-bottom: 1px solid #e4e4e4;
+    backdrop-filter: blur(8px);
+}
+
+.top-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1280px;
+    height: 100px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.brand-name {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: #111111;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 6px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #111111;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: #666666;
+}
+
+/* ================= 메인 영역 */
+.main-wrap {
+    width: 100%;
+}
+
+.hero-block {
+    padding: 112px 0 96px;
+    border-bottom: 1px solid #e4e4e4;
+}
+
+.hero-kicker {
+    margin-bottom: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #666666;
+}
+
+.hero-title {
+    max-width: 960px;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.22;
+    letter-spacing: -1px;
+    color: #111111;
+}
+
+.hero-desc {
+    max-width: 680px;
+    margin-top: 28px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #444444;
+}
+
+/* ================= 공통 블록 헤더 */
+.block-head {
+    margin-bottom: 44px;
+}
+
+.block-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #777777;
+}
+
+.block-title {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -1px;
+    color: #111111;
+}
+
+/* ================= WORK 영역 */
+.work-block {
+    padding: 96px 0;
+    border-bottom: 1px solid #e4e4e4;
+}
+
+.work-list {
+    border-top: 1px solid #111111;
+}
+
+.work-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 36px 0;
+    border-bottom: 1px solid #e4e4e4;
+}
+
+.work-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 210px;
+    flex-shrink: 0;
+}
+
+.work-num {
+    font-size: 14px;
+    font-weight: 700;
+    color: #888888;
+}
+
+.work-tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.work-body {
+    flex: 1;
+    max-width: 660px;
+}
+
+.work-name {
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #111111;
+}
+
+.work-summary {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #444444;
+}
+
+.work-note {
+    width: 240px;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.work-detail {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666666;
+}
+
+/* ================= ABOUT 영역 */
+.about-block {
+    padding: 96px 0;
+    border-bottom: 1px solid #e4e4e4;
+    background-color: #ffffff;
+}
+
+.about-grid {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 56px;
+}
+
+.about-lead-col {
+    width: 48%;
+}
+
+.about-statement {
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.45;
+    color: #111111;
+}
+
+.about-copy {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #444444;
+}
+
+.about-pillar-col {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 48%;
+}
+
+.pillar-card {
+    padding: 28px 32px;
+    background-color: #fafafa;
+    border: 1px solid #e4e4e4;
+}
+
+.pillar-title {
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.pillar-text {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #444444;
+}
+
+/* ================= CONTACT 영역 */
+.contact-block {
+    padding: 56px 0;
+}
+
+.contact-panel {
+    padding: 28px 32px;
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.contact-message {
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #e4e4e4;
+}
+
+.contact-email-text {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-btn-primary {
+    background-color: #ffffff;
+    border: 1px solid #ffffff;
+    color: #111111;
+}
+
+.contact-btn-primary:hover {
+    background-color: #e6e6e6;
+    border-color: #e6e6e6;
+}
+
+.contact-btn-secondary {
+    background-color: transparent;
+    border: 1px solid #555555;
+    color: #ffffff;
+}
+
+.contact-btn-secondary:hover {
+    background-color: #1f1f1f;
+    border-color: #888888;
+}
+
+/* ================= 하단 푸터 */
+.bottom-bar {
+    padding: 32px 0;
+    border-top: 1px solid #e4e4e4;
+    background-color: #fafafa;
+}
+
+.bottom-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111111;
+}
+
+.footer-copy {
+    font-size: 14px;
+    color: #777777;
+}
+
+/* ================= 태블릿 분기점 (1200px 이하) */
+@media (max-width: 1200px) {
+
+    .container-box,
+    .top-inner {
+        padding: 0 28px;
+    }
+
+    .hero-block {
+        padding: 92px 0 80px;
+    }
+
+    .hero-title {
+        font-size: 42px;
+    }
+
+    .work-row {
+        flex-direction: column;
+        gap: 16px;
+        padding: 28px 0;
+    }
+
+    .work-meta,
+    .work-body,
+    .work-note {
+        width: 100%;
+        max-width: none;
+        text-align: left;
+    }
+
+    .work-meta {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .about-grid {
+        flex-direction: column;
+        gap: 36px;
+    }
+
+    .about-lead-col,
+    .about-pillar-col {
+        width: 100%;
+    }
+}
+
+/* ================= 모바일 분기점 (767px 이하) */
+@media (max-width: 767px) {
+
+    .container-box,
+    .top-inner {
+        padding: 0 20px;
+    }
+
+    .top-bar,
+    .top-inner {
+        height: 64px;
+    }
+
+    .brand-name {
+        font-size: 18px;
+    }
+
+    .nav-list {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .hero-block {
+        padding: 64px 0 56px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .hero-desc {
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+    .work-block,
+    .about-block,
+    .contact-block {
+        padding: 64px 0;
+    }
+
+    .block-head {
+        margin-bottom: 28px;
+    }
+
+    .block-title {
+        font-size: 26px;
+    }
+
+    .work-name {
+        font-size: 19px;
+    }
+
+    .about-statement {
+        font-size: 20px;
+    }
+
+    .pillar-card {
+        padding: 20px;
+    }
+
+    .contact-panel {
+        padding: 24px 20px;
+    }
+
+    .contact-message {
+        font-size: 17px;
+    }
+
+    .contact-item {
+        width: 100%;
+        min-width: 0;
+        padding: 16px 18px;
+    }
+
+    .bottom-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
