@@ -210,20 +210,17 @@ a {
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
 }
 
-.work-card__bg {
+.work-card__image {
+    display: block;
     position: relative;
     width: 100%;
     aspect-ratio: 4 / 5;
-    /* 모바일~PC 세로형 포스터 비율 */
     min-height: 340px;
-    background-color: var(--point-color1);
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
+    object-fit: cover;
     transition: transform 0.45s ease;
 }
 
-.work-card:hover .work-card__bg {
+.work-card:hover .work-card__image {
     transform: scale(1.04);
 }
 
@@ -326,47 +323,6 @@ a {
 .work-card__btn--ghost:hover {
     background: rgba(255, 255, 255, 0.28);
     transform: translateY(-1px);
-}
-
-/* 썸네일 이미지 개별 지정 (나중에 url('./...')만 채워 넣기) */
-.thumb-ai-1 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/ai-1.jpg'); */
-}
-
-.thumb-ai-2 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/ai-2.jpg'); */
-}
-
-.thumb-yt-1 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/yt-1.jpg'); */
-}
-
-.thumb-yt-2 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/yt-2.jpg'); */
-}
-
-.thumb-ppt-1 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/ppt-1.jpg'); */
-}
-
-.thumb-ppt-2 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/ppt-2.jpg'); */
-}
-
-.thumb-site-1 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/site-1.jpg'); */
-}
-
-.thumb-site-2 {
-    background-color: #C18C70;
-    /* background-image: url('./assets/site-2.jpg'); */
 }
 
 /* 좌우 화살표 */
@@ -642,7 +598,7 @@ a {
         font-size: 42px;
     }
 
-    .work-card__bg {
+    .work-card__image {
         aspect-ratio: 16 / 14;
         min-height: 300px;
     }
@@ -736,7 +692,7 @@ a {
         display: none;
     }
 
-    .work-card__bg {
+    .work-card__image {
         aspect-ratio: 16 / 13;
         min-height: 280px;
     }

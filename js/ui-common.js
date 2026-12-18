@@ -705,7 +705,15 @@ $(function () {
   // 포트폴리오 작업물 카테고리 필터
   if ($('.work-swiper').length) {
     const workWrapper = $('.work-swiper .swiper-wrapper');
-    const originalWorkSlides = workWrapper.children('.swiper-slide').toArray();
+    const originalWorkSlides = workWrapper
+      .children('.swiper-slide')
+      .toArray()
+      .sort(function (slideA, slideB) {
+        const dateA = $(slideA).find('.work-card').attr('data-date') || '';
+        const dateB = $(slideB).find('.work-card').attr('data-date') || '';
+
+        return dateB.localeCompare(dateA);
+      });
     let workSwiper = null;
 
     function initWorkSwiper(category) {
@@ -717,7 +725,9 @@ $(function () {
       workWrapper.empty();
 
       originalWorkSlides.forEach(function (slide) {
-        if (category === 'all' || slide.dataset.category === category) {
+        const slideCategory = $(slide).find('.work-card').attr('data-category');
+
+        if (category === 'all' || slideCategory === category) {
           workWrapper.append(slide);
         }
       });
