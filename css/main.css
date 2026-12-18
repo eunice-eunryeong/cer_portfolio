@@ -418,7 +418,6 @@ a {
 .work-note {
     width: 240px;
     flex-shrink: 0;
-    text-align: right;
 }
 
 .work-detail {
