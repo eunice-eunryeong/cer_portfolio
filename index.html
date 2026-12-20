@@ -1,16 +1,24 @@
 <!doctype html>
 <html lang="ko">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Eunryeong C | Portfolio" />
+    <meta name="description" content="Eunryeong Choo | Portfolio" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Eunryeong C | Portfolio" />
-    <meta property="og:url" content="https://eunice-eunryeong.github.io/cer_portfolio/" />
-    <meta property="og:image" content="https://eunice-eunryeong.github.io/cer_portfolio/images/og-image.png" />
-    <meta property="og:description" content="문서·콘텐츠 실무와 웹·AI 툴 이해를 갖춘 추은령의 자기소개 페이지입니다" />
-    <title>Eunryeong C — Portfolio</title>
+    <meta
+      property="og:url"
+      content="https://eunice-eunryeong.github.io/cer_portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://eunice-eunryeong.github.io/cer_portfolio/images/og-image.png"
+    />
+    <meta
+      property="og:description"
+      content="문서·콘텐츠 실무와 웹·AI 툴 이해를 갖춘 추은령의 자기소개 페이지입니다"
+    />
+    <title>Eunryeong Choo — Portfolio</title>
     <link rel="icon" href="images/favicon.png" />
     <link rel="apple-touch-icon-precomposed" href="images/favicon.png" />
     <link rel="stylesheet" href="css/jquery-ui.min.css" />
@@ -21,357 +29,591 @@
     <script src="js/jquery-ui.min.js"></script>
     <script src="js/swiper-bundle.min.js"></script>
     <script src="js/ui-common.js?v=1.0.0"></script>
-</head>
+  </head>
 
-<body>
+  <body>
     <div class="page-wrap">
-        <header class="top-bar">
-            <div class="top-inner">
-                <div class="brand-box">
-                    <a href="#" class="brand-name">Eunryeong C</a>
-                </div>
-                <nav class="nav-box" aria-label="주요 메뉴">
-                    <ul class="nav-list">
-                        <li class="nav-item"><a href="#work" class="nav-link">work</a></li>
-                        <li class="nav-item"><a href="#about" class="nav-link">about</a></li>
-                        <li class="nav-item"><a href="#contact" class="nav-link">contact</a></li>
-                    </ul>
-                </nav>
+      <header class="top-bar">
+        <div class="top-inner">
+          <div class="brand-box">
+            <a href="#" class="brand-name">Eunryeong Choo</a>
+          </div>
+          <nav class="nav-box" aria-label="주요 메뉴">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="#work" class="nav-link">work</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about" class="nav-link">about</a>
+              </li>
+              <li class="nav-item">
+                <a href="#career" class="nav-link">career</a>
+              </li>
+              <li class="nav-item">
+                <a href="#contact" class="nav-link">contact</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+      <main id="top" class="main-wrap">
+        <div class="hero-block">
+          <div class="container-box">
+            <p class="hero-kicker">
+              PORTFOLIO / 사무보조 · AI활용 · 콘텐츠 제작
+            </p>
+            <h1 class="hero-title">문서·콘텐츠 실무<br /><em>추은령</em></h1>
+            <p class="hero-desc">
+              문서와 데이터를 정확하게 다루는 사무 지원 역량에, AI·콘텐츠 제작
+              감각을 더해 팀의 업무 흐름을 매끄럽게 연결합니다.
+            </p>
+          </div>
+        </div>
+        <div id="work" class="work-block">
+          <div class="container-box">
+            <div class="block-head work-block-head">
+              <span class="block-label">Selected Work</span>
+              <h2 class="block-title">Projects</h2>
+              <div class="work-swiper-navigation">
+                <button
+                  type="button"
+                  class="swiper-button-prev work-swiper-prev"
+                  aria-label="이전 프로젝트"
+                ></button>
+                <button
+                  type="button"
+                  class="swiper-button-next work-swiper-next"
+                  aria-label="다음 프로젝트"
+                ></button>
+              </div>
             </div>
-        </header>
-        <main id="top" class="main-wrap">
-            <div class="hero-block">
-                <div class="container-box">
-                    <p class="hero-kicker">EUNRYEONG C / 사무보조 · AI활용 · 콘텐츠 제작</p>
-                    <h1 class="hero-title">
-                        안녕하십니까 추은령입니다
-                    </h1>
-                    <p class="hero-desc">
-                        문서·일정·데이터를 관리하는 사무운영 감각과 전달력을 높이는 콘텐츠 제작을 한 흐름으로 연결합니다.
+            <div
+              class="work-showcase"
+              aria-label="프로젝트 포트폴리오 슬라이드"
+            >
+              <div
+                class="work-tabs"
+                role="tablist"
+                aria-label="프로젝트 카테고리"
+              >
+                <button
+                  type="button"
+                  class="work-tab-btn is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-category="all"
+                >
+                  전체
+                </button>
+                <button
+                  type="button"
+                  class="work-tab-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="ai-video"
+                >
+                  AI영상
+                </button>
+                <button
+                  type="button"
+                  class="work-tab-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="youtube"
+                >
+                  유튜브
+                </button>
+                <button
+                  type="button"
+                  class="work-tab-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="ppt-card"
+                >
+                  PPT 및 카드뉴스
+                </button>
+                <button
+                  type="button"
+                  class="work-tab-btn"
+                  role="tab"
+                  aria-selected="false"
+                  data-category="site-renewal"
+                >
+                  사이트 리뉴얼
+                </button>
+              </div>
+
+              <div class="work-swiper-wrap">
+                <div class="swiper work-swiper">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="ai-video"
+                        data-date="20260810"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/lizzie.png"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">AI영상</span>
+                          <h3 class="work-card__title">리지 보든 예고편</h3>
+                          <p class="work-card__desc">
+                            기획, AI 영상 생성 및 부분 편집
+                          </p>
+                          <div class="work-card__actions">
+                            <a
+                              href="https://youtu.be/EVGU0rNWgaI"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--primary"
+                              >watch a video</a
+                            >
+                            <a
+                              href="pdf/lizzie.pdf"
+                              target="_blank"
+                              class="work-card__btn work-card__btn--ghost"
+                              >PDF download</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="ai-video"
+                        data-date="20260413"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/mmca.png"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">AI영상</span>
+                          <h3 class="work-card__title">MMCA 로고 모션 제작</h3>
+                          <p class="work-card__desc">
+                            AI 영상 생성, 모션 제작 및 편집
+                          </p>
+                          <div class="work-card__actions">
+                            <a
+                              href="https://youtu.be/R5R_kihsPbM"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--primary"
+                              >watch a video</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="youtube"
+                        data-date="20220630"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/DHRM.png"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">유튜브</span>
+                          <h3 class="work-card__title">
+                            호텔외식경영학과 유튜브
+                          </h3>
+                          <p class="work-card__desc">
+                            동아리 운영 및 영상 제작
+                          </p>
+                          <div class="work-card__actions">
+                            <a
+                              href="https://www.youtube.com/@chu_hrm/videos"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--primary"
+                              >watch videos</a
+                            >
+                            <a
+                              href="pdf/lizzie.pdf"
+                              target="_blank"
+                              class="work-card__btn work-card__btn--ghost"
+                              >PDF download</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="ppt-card"
+                        data-date="20241201"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/jimac_thumb.jpeg"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">PPT 및 카드뉴스</span>
+                          <h3 class="work-card__title">
+                            제주공공투자관리센터 연차보고서
+                          </h3>
+                          <p class="work-card__desc">발표자료 제작</p>
+                          <div class="work-card__actions">
+                            <a
+                              href="pdf/jimac_anualreport.pdf"
+                              download
+                              class="work-card__btn work-card__btn--primary"
+                              >PDF download</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="ppt-card"
+                        data-date="20221202"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/tip_card.png"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">PPT 및 카드뉴스</span>
+                          <h3 class="work-card__title">
+                            과탑의 학습법 카드뉴스
+                          </h3>
+                          <p class="work-card__desc">PPT 제작 및 발표</p>
+                          <div class="work-card__actions">
+                            <a
+                              href="pdf/Learning5.0_study_presentation.pdf"
+                              download
+                              class="work-card__btn work-card__btn--primary"
+                              >PDF download</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="site-renewal"
+                        data-date="20260414"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/mmca_thumb.png"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">사이트 리뉴얼</span>
+                          <h3 class="work-card__title">
+                            국립현대미술관 리뉴얼
+                          </h3>
+                          <p class="work-card__desc">
+                            기획, 디자인, 개발 및 배포
+                          </p>
+                          <div class="work-card__actions">
+                            <a
+                              href="https://www.mmca.go.kr/"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--primary"
+                              >Original</a
+                            >
+                            <a
+                              href="https://eunice-eunryeong.github.io/mmca/"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--ghost"
+                              >Renewal</a
+                            >
+                            <a
+                              href="pdf/mmca_renewal_project.pdf"
+                              target="_blank"
+                              class="work-card__btn work-card__btn--ghost"
+                              >PDF download</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div
+                        class="work-card"
+                        data-category="site-renewal"
+                        data-date="20260801"
+                      >
+                        <img
+                          class="work-card__image"
+                          src="images/high1_thumb.png"
+                          alt=""
+                        />
+                        <div class="work-card__dim"></div>
+                        <div class="work-card__content">
+                          <span class="work-card__badge">사이트 리뉴얼</span>
+                          <h3 class="work-card__title">High1리조트 리뉴얼</h3>
+                          <p class="work-card__desc">
+                            기획, 디자인(로그인 페이지 제외)
+                          </p>
+                          <div class="work-card__actions">
+                            <a
+                              href="https://www.high1.com/www/index.do"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--primary"
+                              >Original</a
+                            >
+                            <a
+                              href="https://eunice-eunryeong.github.io/high1resort/"
+                              target="_blank"
+                              rel="noopener"
+                              class="work-card__btn work-card__btn--ghost"
+                              >Renewal</a
+                            >
+                            <a
+                              href="pdf/high1resort.pdf"
+                              target="_blank"
+                              class="work-card__btn work-card__btn--ghost"
+                              >PDF download</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-pagination work-swiper-pagination"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="work-list">
+              <div class="work-row">
+                <div class="work-meta">
+                  <span class="work-num">01</span>
+                  <span class="work-tag">TRUST &amp; ADAPTABILITY</span>
+                </div>
+                <div class="work-body">
+                  <h3 class="work-name">신뢰 기반의 협업 태도와 학습·적응력</h3>
+                  <p class="work-summary">
+                    학점 4.43/4.5로 학부 수석 졸업했으며 공공연구기관 보조
+                    과정에서 업무 태도를 인정받아 주변에서 지인 추천을 요청받을
+                    만큼 현장 신뢰를 쌓았습니다. 새로운 도구나 업무 맥락을
+                    빠르게 익혀 업무에 적용하고 팀의 요구에 맞춰 대응합니다.
+                  </p>
+                </div>
+              </div>
+
+              <div class="work-row">
+                <div class="work-meta">
+                  <span class="work-num">02</span>
+                  <span class="work-tag">OFFICE &amp; OPERATIONS</span>
+                </div>
+                <div class="work-body">
+                  <h3 class="work-name">
+                    기록·문서 정리와 시각·웹 기초를 갖춘 실무 지원력
+                  </h3>
+                  <p class="work-summary">
+                    제주연구원 제주공공투자관리센터에서 연구 자료 분류·아카이빙,
+                    회의록 작성, 내부 보고 자료 제작 보조 및 디자인 제안·제작을
+                    수행했습니다. 문서 작업부터 AI 기반 영상 생성, PPT·카드뉴스
+                    제작, 웹사이트 리뉴얼까지 업무에 필요한 다양한 툴을
+                    다룹니다.
+                  </p>
+                </div>
+              </div>
+              <div class="work-row">
+                <div class="work-meta">
+                  <span class="work-num">03</span>
+                  <span class="work-tag">PRACTICAL PROBLEM-SOLVING</span>
+                </div>
+                <div class="work-body">
+                  <h3 class="work-name">
+                    제한된 환경에서도 대안을 찾는 문제 해결력
+                  </h3>
+                  <p class="work-summary">
+                    무료 버전 생성형 AI 툴만 사용해야 하는 조건에서는 어색한
+                    인물·음성 표현을 무리하게 쓰지 않고 클레이 애니메이션 질감과
+                    최소한의 대사 연출로 완성도를 높였습니다. 작업 환경에 특정
+                    프로그램이 없을 때도 웹 기반 툴(미리캔버스, 피그마 등)을
+                    병행해 마감 일정을 지켰습니다.
+                  </p>
+                </div>
+              </div>
+              <div class="work-row">
+                <div class="work-meta">
+                  <span class="work-num">04</span>
+                  <span class="work-tag">PROCESS &amp; VERIFICATION</span>
+                </div>
+                <div class="work-body">
+                  <h3 class="work-name">실수를 줄이는 절차와 반복 확인 습관</h3>
+                  <p class="work-summary">
+                    연구원 근무 당시 7명의 연구원을 지원하며 연간 약 1,100건의
+                    문서를 분류하고 공용 폴더 원본 파일이 훼손되지 않도록
+                    복사본에서 먼저 작업한 뒤 반영했습니다. 수치를 다루는 업무나
+                    디자인·웹 작업에서도 여러 번 검토하고 피드백을 반영해
+                    결과물의 정확도를 높입니다.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section id="about" class="about-block">
+          <div class="container-box">
+            <div class="about-grid">
+              <div class="about-lead-col">
+                <div class="block-head">
+                  <span class="block-label">ABOUT</span>
+                  <h2 class="block-title">
+                    빠른 흐름 속에서도 기본기를 놓치지 않고,<br />
+                    함께 일하는 사람이 편해지는 구조를 만듭니다.
+                  </h2>
+                </div>
+                <p class="about-copy">
+                  새로운 자료를 조사하고 정리하는 꼼꼼함, 사람들의 시선을 붙잡는
+                  카피와 구성력, 마감 기한을 지키는 실행력을 바탕으로
+                  사무보조·마케팅·콘텐츠가 교차하는 현장에서 즉시 힘을 보탤 수
+                  있습니다.
+                </p>
+                <div class="about-pillar-col">
+                  <div class="pillar-card">
+                    <h3 class="pillar-title">정확한 정리와 운영</h3>
+                    <p class="pillar-text">
+                      파일 버전 관리, 데이터 입력 검수, 회의록·공지 정리처럼 티
+                      나지 않지만 멈추면 전체 속도가 느려지는 일을 끝까지
+                      챙깁니다.
                     </p>
+                  </div>
+                  <div class="pillar-card">
+                    <h3 class="pillar-title">명확한 언어와 시각 구성</h3>
+                    <p class="pillar-text">
+                      전하려는 핵심을 한 줄로 먼저 세우고, 그 뒤에 근거와
+                      디테일을 배치해 읽는 사람이 헤매지 않도록 만듭니다.
+                    </p>
+                  </div>
                 </div>
-            </div>
-            <div id="work" class="work-block">
-                <div class="container-box">
-                    <div class="block-head work-block-head">
-                        <span class="block-label">01 / WORK</span>
-                        <h2 class="block-title">Selected Work</h2>
-                        <div class="work-swiper-navigation">
-                            <button type="button" class="swiper-button-prev work-swiper-prev"
-                                aria-label="이전 프로젝트"></button>
-                            <button type="button" class="swiper-button-next work-swiper-next"
-                                aria-label="다음 프로젝트"></button>
-                        </div>
-                    </div>
-                    <div class="work-showcase" aria-label="프로젝트 포트폴리오 슬라이드">
-                        <div class="work-tabs" role="tablist" aria-label="프로젝트 카테고리">
-                            <button type="button" class="work-tab-btn is-active" role="tab" aria-selected="true"
-                                data-category="all">전체</button>
-                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
-                                data-category="ai-video">AI영상</button>
-                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
-                                data-category="youtube">유튜브</button>
-                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
-                                data-category="ppt-card">PPT 및 카드뉴스</button>
-                            <button type="button" class="work-tab-btn" role="tab" aria-selected="false"
-                                data-category="site-renewal">사이트 리뉴얼</button>
-                        </div>
-
-                        <div class="work-swiper-wrap">
-                            <div class="swiper work-swiper">
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="ai-video" data-date="20260810">
-                                            <img class="work-card__image" src="images/lizzie.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">AI영상</span>
-                                                <h3 class="work-card__title">리지 보든 예고편</h3>
-                                                <p class="work-card__desc">기획, AI 영상 생성 및 부분 편집</p>
-                                                <div class="work-card__actions">
-                                                    <a href="https://youtu.be/EVGU0rNWgaI" target="_blank"
-                                                        rel="noopener"
-                                                        class="work-card__btn work-card__btn--primary">watch a video</a>
-                                                    <a href="pdf/lizzie.pdf" target="_blank"
-                                                        class="work-card__btn work-card__btn--ghost">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="ai-video" data-date="20260413">
-                                            <img class="work-card__image" src="images/mmca.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">AI영상</span>
-                                                <h3 class="work-card__title">MMCA 로고 모션 제작</h3>
-                                                <p class="work-card__desc">AI 영상 생성, 모션 제작 및 편집</p>
-                                                <div class="work-card__actions">
-                                                    <a href="https://youtu.be/R5R_kihsPbM" target="_blank"
-                                                        rel="noopener"
-                                                        class="work-card__btn work-card__btn--primary">watch a video</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="ai-video" data-date="20260324">
-                                            <img class="work-card__image" src="images/29cm.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">AI영상</span>
-                                                <h3 class="work-card__title">29CM 광고 제작</h3>
-                                                <p class="work-card__desc">AI 영상 프로젝트</p>
-                                                <div class="work-card__actions">
-                                                    <a href="https://youtube.com/shorts/DYhFdP9tgDw?feature=share"
-                                                        target="_blank" rel="noopener"
-                                                        class="work-card__btn work-card__btn--primary">watch a video</a>
-                                                    <a href="pdf/lizzie.pdf" target="_blank"
-                                                        class="work-card__btn work-card__btn--ghost">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="youtube" data-date="20220630">
-                                            <img class="work-card__image" src="images/favicon.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">유튜브</span>
-                                                <h3 class="work-card__title">호텔외식경영학과 유튜브</h3>
-                                                <p class="work-card__desc">동아리 운영 및 영상 제작</p>
-                                                <div class="work-card__actions">
-                                                    <a href="https://www.youtube.com/@chu_hrm/videos" target="_blank"
-                                                        rel="noopener"
-                                                        class="work-card__btn work-card__btn--primary">watch videos</a>
-                                                    <a href="pdf/lizzie.pdf" target="_blank"
-                                                        class="work-card__btn work-card__btn--ghost">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="ppt-card" data-date="20241201">
-                                            <img class="work-card__image" src="images/favicon.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">PPT 및 카드뉴스</span>
-                                                <h3 class="work-card__title">제주공공투자관리센터 연차보고서</h3>
-                                                <p class="work-card__desc">발표자료 제작</p>
-                                                <div class="work-card__actions">
-                                                    <a href="pdf/jimac_anualreport.pdf" download
-                                                        class="work-card__btn work-card__btn--primary">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="ppt-card" data-date="20221202">
-                                            <img class="work-card__image" src="images/favicon.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">PPT 및 카드뉴스</span>
-                                                <h3 class="work-card__title">과탑의 학습법 카드뉴스</h3>
-                                                <p class="work-card__desc">PPT 제작 및 발표</p>
-                                                <div class="work-card__actions">
-                                                    <a href="pdf/Learning5.0_study_presentation.pdf" download
-                                                        class="work-card__btn work-card__btn--primary">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="site-renewal" data-date="20260414">
-                                            <img class="work-card__image" src="images/mmca-mockup-m.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">사이트 리뉴얼</span>
-                                                <h3 class="work-card__title">국립현대미술관 리뉴얼</h3>
-                                                <p class="work-card__desc">기획, 디자인, 개발 및 배포</p>
-                                                <div class="work-card__actions">
-                                                    <a href="https://www.mmca.go.kr/" target="_blank" rel="noopener"
-                                                        class="work-card__btn work-card__btn--primary">Original</a>
-                                                    <a href="https://eunice-eunryeong.github.io/mmca/" target="_blank"
-                                                        rel="noopener"
-                                                        class="work-card__btn work-card__btn--ghost">Renewal</a>
-                                                    <a href="pdf/mmca_renewal_project.pdf" target="_blank"
-                                                        class="work-card__btn work-card__btn--ghost">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="work-card" data-category="site-renewal" data-date="20260801">
-                                            <img class="work-card__image" src="images/high1-mockup-m.png" alt="" />
-                                            <div class="work-card__dim"></div>
-                                            <div class="work-card__content">
-                                                <span class="work-card__badge">사이트 리뉴얼</span>
-                                                <h3 class="work-card__title">High1리조트 리뉴얼</h3>
-                                                <p class="work-card__desc">기획, 디자인(로그인 페이지 제외)</p>
-                                                <div class="work-card__actions">
-                                                    <a href="https://www.high1.com/www/index.do" target="_blank"
-                                                        rel="noopener"
-                                                        class="work-card__btn work-card__btn--primary">Original</a>
-                                                    <a href="https://eunice-eunryeong.github.io/high1resort/"
-                                                        target="_blank" rel="noopener"
-                                                        class="work-card__btn work-card__btn--ghost">Renewal</a>
-                                                    <a href="pdf/high1resort.pdf" target="_blank"
-                                                        class="work-card__btn work-card__btn--ghost">PDF download</a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="swiper-pagination work-swiper-pagination"></div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="work-list">
-                        <div class="work-row">
-                            <div class="work-meta">
-                                <span class="work-num">01</span>
-                                <span class="work-tag">TRUST &amp; ADAPTABILITY</span>
-                            </div>
-                            <div class="work-body">
-                                <h3 class="work-name">신뢰 기반의 협업 태도와 학습·적응력</h3>
-                                <p class="work-summary">
-                                    학점 4.43/4.5로 학부 수석 졸업했으며 공공연구기관 보조 과정에서 태도를 인정받아 주변에서 지인 추천을 요청받을 만큼 현장 신뢰를 쌓았습니다.
-                                    <br />
-                                    새 도구나 업무 맥락을 익혀 실제 산출물로 연결하려는 태도가 이어져 왔습니다.
-                                </p>
-                            </div>
-                            <div class="work-note">
-                                <span class="work-detail">Adaptability · Continuous Learning</span>
-                            </div>
-                        </div>
-
-                        <div class="work-row">
-                            <div class="work-meta">
-                                <span class="work-num">02</span>
-                                <span class="work-tag">OFFICE &amp; OPERATIONS</span>
-                            </div>
-                            <div class="work-body">
-                                <h3 class="work-name">기록·문서 정리와 시각·웹 기초를 함께 다룰 수 있는 실무 지원력</h3>
-                                <p class="work-summary">
-                                    제주연구원 제주공공투자관리센터에서 연구 자료 분류·아카이빙, 회의록 작성, 내부 보고 자료 제작 보조 및 디자인 제안·제작을 수행했습니다.
-                                    <br />
-                                    서류 작성부터 영상 제작까지, 업무에 필요한 다양한 툴을 활용할 수 있습니다. AI 기반 영상 생성, PPT·카드뉴스 제작, 웹사이트 리뉴얼 등
-                                    다양한
-                                    프로젝트를 수행하며 경험을 쌓았습니다.
-                                </p>
-                            </div>
-                            <div class="work-note">
-                                <span class="work-detail">Documentation · Archiving · Visual & Web Support</span>
-                            </div>
-                        </div>
-                        <div class="work-row">
-                            <div class="work-meta">
-                                <span class="work-num">03</span>
-                                <span class="work-tag">PRACTICAL PROBLEM-SOLVING</span>
-                            </div>
-                            <div class="work-body">
-                                <h3 class="work-name">기록·문서 정리와 시각·웹 기초를 함께 다룰 수 있는 실무 지원력</h3>
-                                <p class="work-summary">
-                                    무료 버전 생성형 AI 툴만 사용해야 하는 조건에서는 어색한 인물·음성 표현을 무리하게 쓰지 않고 클레이 애니메이션 질감과 최소한의 대사라는 연출로
-                                    완성도를 높였습니다.
-                                    <br />
-                                    개인 작업 환경에 특정 프로그램이 없을 때도 학원 PC와 웹 기반 툴(미리캔버스, 피그마 등)을 병행하며 마감 일정을 지켰습니다.
-                                </p>
-                            </div>
-                            <div class="work-note">
-                                <span class="work-detail">Problem Solving · Resourcefulness · Execution</span>
-                            </div>
-                        </div>
-                        <div class="work-row">
-                            <div class="work-meta">
-                                <span class="work-num">04</span>
-                                <span class="work-tag">PROCESS &amp; VERIFICATION</span>
-                            </div>
-                            <div class="work-body">
-                                <h3 class="work-name">실수를 줄이는 절차와 반복 확인 습관</h3>
-                                <p class="work-summary">
-                                    연구원 근무 당시 7명의 연구원을 지원하며 연간 약 1,100건의 문서를 분류하고, 공용 폴더 원본 파일이 훼손되지 않도록 복사본에서 먼저 작업한 뒤
-                                    반영했습니다.
-                                    <br />
-                                    수치를 다루는 업무나 디자인·웹 작업에서도 여러 번 검토하고 피드백을 반영하며 결과물의 정확도를 챙깁니다.
-                                </p>
-                            </div>
-                            <div class="work-note">
-                                <span class="work-detail">Data Integrity · Review Process · Quality Check</span>
-                            </div>
-                        </div>
-                    </div>
+              </div>
+              <div id="career" class="career-col">
+                <div class="career-block-head">
+                  <span class="block-label">CAREER</span>
+                  <h3 class="career-block-title">Experience</h3>
                 </div>
-            </div>
-            <div id="about" class="about-block">
-                <div class="container-box">
-                    <div class="block-head">
-                        <span class="block-label">02 / ABOUT</span>
-                        <h2 class="block-title">빠른 흐름 속에서도 기본기를 놓치지 않고,<br />
-                            함께 일하는 사람이 편해지는 구조를 만듭니다.</h2>
-                    </div>
 
-                    <div class="about-grid">
-                        <div class="about-lead-col">
-                            <p class="about-copy">
-                                새로운 자료를 조사하고 정리하는 꼼꼼함, 사람들의 시선을 붙잡는 카피와 구성력,
-                                마감 기한을 지키는 실행력을 바탕으로 사무보조·마케팅·콘텐츠가 교차하는 현장에서
-                                즉시 힘을 보탤 수 있습니다.
-                            </p>
-                        </div>
-                        <div class="about-pillar-col">
-                            <div class="pillar-card">
-                                <h3 class="pillar-title">정확한 정리와 운영</h3>
-                                <p class="pillar-text">
-                                    파일 버전 관리, 데이터 입력 검수, 회의록·공지 정리처럼 티 나지 않지만 멈추면
-                                    전체 속도가 느려지는 일을 끝까지 챙깁니다.
-                                </p>
-                            </div>
-                            <div class="pillar-card">
-                                <h3 class="pillar-title">명확한 언어와 시각 구성</h3>
-                                <p class="pillar-text">
-                                    전하려는 핵심을 한 줄로 먼저 세우고, 그 뒤에 근거와 디테일을 배치해 읽는 사람이
-                                    헤매지 않도록 만듭니다.
-                                </p>
-                            </div>
-                        </div>
+                <div class="career-list">
+                  <article class="career-item">
+                    <div class="career-period">2024.06 — 2025.10</div>
+                    <div class="career-content">
+                      <h3 class="career-role">연구보조원</h3>
+                      <p class="career-company">
+                        제주연구원 · 제주공공투자관리센터
+                      </p>
+                      <p class="career-desc">
+                        과제위촉직으로 문서·자료를 정리하고 업무를 지원했습니다.
+                        반복 업무의 정확도와 일정 준수를 중심으로 팀 내 행정
+                        흐름을 돕는 역할을 담당했습니다.
+                      </p>
                     </div>
-                </div>
-            </div>
-            <div id="contact" class="contact-block">
-                <div class="container-box">
-                    <div class="block-head">
-                        <span class="block-label">03 / CONTACT</span>
-                        <h2 class="block-title">Get in Touch</h2>
-                    </div>
+                  </article>
 
-                    <div class="contact-panel">
-                        <p class="contact-email-text">언제든 연락주십쇼 열심히 하겠슴다^^7</p>
-                        <p class="contact-message">
-                            이력서 확인 및 이메일 문의는 아래 버튼으로 연결됩니다.
-                        </p>
-                        <div class="contact-actions">
-                            <a href="pdf/eunryeongchoo_resume.pdf" download="추은령 이력서"
-                                class="contact-btn contact-btn-primary">
-                                이력서 download (PDF)
-                            </a>
-                            <a href="mailto:eunice711@naver.com" class="contact-btn contact-btn-secondary">
-                                이메일 보내기
-                            </a>
-                        </div>
+                  <article class="career-item">
+                    <div class="career-period">2024.02 — 2024.04</div>
+                    <div class="career-content">
+                      <h3 class="career-role">강의보조</h3>
+                      <p class="career-company">제주한라대학교 · 학부 조교실</p>
+                      <p class="career-desc">
+                        학부 조교실 아르바이트로 강의 준비와 보조 업무를
+                        수행하며 자료 정리와 담당 교원 지원 업무를 병행했습니다.
+                      </p>
                     </div>
+                  </article>
+
+                  <article class="career-item">
+                    <div class="career-period">2023.04 — 2023.06</div>
+                    <div class="career-content">
+                      <h3 class="career-role">식음팀 아르바이트</h3>
+                      <p class="career-company">메종글래드 제주 · 삼다정</p>
+                      <p class="career-desc">
+                        서비스 현장에서 식음 보조 업무를 수행하며 정해진 절차와
+                        협업 기준을 지키는 실무 경험을 쌓았습니다.
+                      </p>
+                    </div>
+                  </article>
+
+                  <article class="career-item career-item--education">
+                    <div class="career-period">2021.03 — 2025.02</div>
+                    <div class="career-content">
+                      <h3 class="career-role">호텔외식경영학과</h3>
+                      <p class="career-company">제주한라대학교 · 학부수석</p>
+                      <p class="career-desc">
+                        호텔외식경영학과를 졸업했습니다. 학과 학생회와
+                        대외활동을 통해 운영, 기획, 협업과 콘텐츠 제작 경험을
+                        넓혔습니다.
+                      </p>
+                    </div>
+                  </article>
                 </div>
+              </div>
             </div>
-        </main>
-        <footer class="bottom-bar">
-            <div class="container-box bottom-inner">
-                <span class="footer-name">Eunryeong C</span>
-                <span class="footer-copy">Copyright &copy; 2026 Eunryeong C. All rights reserved.</span>
+          </div>
+        </section>
+
+        <section id="contact" class="contact-block">
+          <div class="container-box">
+            <div class="block-head">
+              <span class="block-label">03 / CONTACT</span>
+              <h2 class="block-title">Get in Touch</h2>
             </div>
-        </footer>
+
+            <div class="contact-panel">
+              <p class="contact-email-text">
+                언제든 편하게 연락주세요. 꼼꼼하고 성실하게 해내겠습니다.
+              </p>
+              <p class="contact-message">
+                이력서 확인 및 이메일 문의는 아래 버튼으로 연결됩니다.
+              </p>
+              <div class="contact-actions">
+                <a
+                  href="pdf/eunryeongchoo_resume.pdf"
+                  download="추은령 이력서"
+                  class="contact-btn contact-btn-primary"
+                >
+                  이력서 download (PDF)
+                </a>
+                <a
+                  href="mailto:eunice711@naver.com"
+                  class="contact-btn contact-btn-secondary"
+                >
+                  이메일 보내기
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="bottom-bar">
+        <div class="container-box bottom-inner">
+          <span class="footer-name">Eunryeong Choo</span>
+          <span class="footer-copy"
+            >Copyright &copy; 2026 Eunryeong Choo. All rights reserved.</span
+          >
+        </div>
+      </footer>
     </div>
-</body>
-
+  </body>
 </html>
