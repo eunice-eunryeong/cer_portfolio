@@ -97,7 +97,7 @@ a {
   pointer-events: none;
 }
 
-.hero-block > .container-box {
+.hero-block>.container-box {
   height: 100%;
 }
 
@@ -136,6 +136,7 @@ a {
   letter-spacing: -1px;
   color: var(--gray-400);
 }
+
 
 .hero-desc {
   position: relative;
@@ -266,12 +267,10 @@ a {
 .work-card__dim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(17, 17, 17, 0.04) 0%,
-    rgba(17, 17, 17, 0.22) 48%,
-    rgba(17, 17, 17, 0.88) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(17, 17, 17, 0.04) 0%,
+      rgba(17, 17, 17, 0.22) 48%,
+      rgba(17, 17, 17, 0.88) 100%);
   pointer-events: none;
 }
 
@@ -379,9 +378,7 @@ a {
   left: auto;
   right: auto;
   border-radius: 50%;
-  background: var(--point-color1)
-    url('../images/common/arrow-right-s-line-w.svg') center / 24px 24px
-    no-repeat;
+  background: var(--point-color1) url('../images/common/arrow-right-s-line-w.svg') center / 24px 24px no-repeat;
   border: 1px solid #d6d9e0;
   color: #111;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
@@ -700,6 +697,7 @@ a {
 
 /* ================= 태블릿 분기점 (1200px 이하) */
 @media (max-width: 1200px) {
+
   .container-box,
   .top-inner {
     padding: 0 28px;
@@ -754,6 +752,7 @@ a {
 
 /* ================= 모바일 분기점 (767px 이하) */
 @media (max-width: 767px) {
+
   .container-box,
   .top-inner {
     padding: 0 20px;
