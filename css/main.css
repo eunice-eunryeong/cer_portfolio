@@ -645,29 +645,17 @@ a {
     color 0.2s ease;
 }
 
-.contact-btn-primary {
+.contact-btn {
   background-color: var(--gray-400);
   border: 1px solid var(--gray-400);
   color: var(--gray-500);
   border-radius: 20px;
 }
 
-.contact-btn-primary:hover {
+.contact-btn:hover {
   background-color: var(--point-color3);
   border-color: var(--point-color3);
   color: var(--gray-400);
-}
-
-.contact-btn-secondary {
-  background-color: transparent;
-  border: 1px solid var(--point-color2);
-  color: var(--gray-400);
-  border-radius: 20px;
-}
-
-.contact-btn-secondary:hover {
-  background-color: var(--point-color3);
-  border-color: var(--point-color3);
 }
 
 /* ================= 하단 푸터 */
